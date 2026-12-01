@@ -30,8 +30,8 @@ class ConsolidateDuplicateSubjects extends Command
             'grade_level',
             DB::raw('COUNT(*) as total_count')
         )
-            ->groupBy('norm_name', 'grade_level')
-            ->having('total_count', '>', 1)
+            ->groupBy(DB::raw('LOWER(TRIM(name))'), 'grade_level')
+            ->havingRaw('COUNT(*) > 1')
             ->get();
 
         if ($duplicateGroups->isEmpty()) {
