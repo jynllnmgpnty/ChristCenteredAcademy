@@ -23,8 +23,10 @@ chown -R www-data:www-data /var/www/html/storage /var/www/html/bootstrap/cache
 # Ensure public/storage symlink exists
 php artisan storage:link --force || true
 
-# Clear stale runtime caches and rebuild if APP_KEY is present
-php artisan optimize:clear || true
+# Clear stale file-based bootstrap caches before migrations
+php artisan config:clear || true
+php artisan route:clear || true
+php artisan view:clear || true
 if [ -n "${APP_KEY}" ]; then
     php artisan config:cache || true
     php artisan route:cache || true
