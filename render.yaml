@@ -2,7 +2,7 @@ services:
   - type: web
     name: christ-centered-academy
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /up
     envVars:
       - key: APP_NAME
