@@ -57,11 +57,7 @@ return [
             'search_path' => env('DB_SCHEMA', 'public'),
             'sslmode' => env('DB_SSLMODE', 'prefer'),
             'options' => extension_loaded('pdo_pgsql') ? array_filter([
-                PDO::ATTR_EMULATE_PREPARES => (
-                    filter_var(env('DB_PGSQL_EMULATE_PREPARES', false), FILTER_VALIDATE_BOOLEAN)
-                    || (string) env('DB_PORT', '') === '6543'
-                    || str_contains((string) env('DB_URL', env('DATABASE_URL', '')), ':6543')
-                ) ? true : null,
+                PDO::ATTR_EMULATE_PREPARES => filter_var(env('DB_PGSQL_EMULATE_PREPARES', false), FILTER_VALIDATE_BOOLEAN) ? true : null,
             ]) : [],
         ],
 

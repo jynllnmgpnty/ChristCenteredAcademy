@@ -67,11 +67,11 @@ Open `.env` and configure your Supabase PostgreSQL connection (either via `DB_UR
 
 ```env
 DB_CONNECTION=pgsql
-DB_URL="postgresql://postgres.<project-ref>:<password>@aws-0-<region>.pooler.supabase.com:6543/postgres?sslmode=require"
+DB_URL="postgresql://postgres.<project-ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres?sslmode=require"
 DB_SSLMODE=require
 ```
 
-> **Note:** When using Supabase's Transaction Pooler on port `6543`, `config/database.php` automatically enables `PDO::ATTR_EMULATE_PREPARES`.
+> **Note:** Use Supabase's **Session Pooler** URI (port `5432`) for IPv4 compatibility and full PostgreSQL native prepared-statement support.
 
 ### Step 3: Run Migrations & Seed Demo Data
 
@@ -102,7 +102,7 @@ This repository includes a production `Dockerfile`, `docker/entrypoint.sh`, and 
 
 1. **Create a Supabase Project:**
    - In Supabase, go to **Connect** (or **Project Settings → Database**) and copy the PostgreSQL connection string (`URI`).
-   - Use the **Transaction Pooler** URI (port `6543`) or **Session Pooler** URI (port `5432`) with `?sslmode=require`.
+   - Use the **Session Pooler** URI (port `5432`) with `?sslmode=require` (recommended for IPv4 compatibility and full PostgreSQL native prepared-statement support).
 2. **Deploy on Render:**
    - Connect your GitHub repository in Render as a **Blueprint** (`render.yaml`) or **Web Service (Docker)**.
    - Set the required environment variables in Render:
