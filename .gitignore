@@ -1,0 +1,100 @@
+# =========================================================================
+# CCA Application - Production Hardened .gitignore
+# =========================================================================
+
+# -------------------------------------------------------------------------
+# 1. Environment & Sensitive Credentials (CRITICAL)
+# -------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+auth.json
+*.pem
+*.key
+*.crt
+*.cert
+*.pfx
+*.p12
+oauth-private.key
+oauth-public.key
+
+# -------------------------------------------------------------------------
+# 2. Database Dumps & Disaster Recovery Backups (CRITICAL)
+# -------------------------------------------------------------------------
+*.sql
+*.sql.gz
+*.dump
+*.bak
+/storage/app/backups/
+/storage/app/private/backups/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+database/*.sqlite
+
+# -------------------------------------------------------------------------
+# 3. Laravel Storage & Uploaded User Content (HIGH)
+# -------------------------------------------------------------------------
+/storage/*.key
+/storage/pail
+/storage/debugbar/
+/public/storage
+/public/hot
+
+# -------------------------------------------------------------------------
+# 4. Dependencies & Vendor Directories
+# -------------------------------------------------------------------------
+/node_modules
+/vendor
+
+# -------------------------------------------------------------------------
+# 5. Testing, Caching & Log Files
+# -------------------------------------------------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.phpunit.result.cache
+/.phpunit.cache
+/coverage/
+coverage.xml
+clover.xml
+.pest/
+/storage/framework/testing/
+
+# -------------------------------------------------------------------------
+# 6. Deployment & Container Build Artifacts
+# -------------------------------------------------------------------------
+.docker/
+/dist/
+
+# -------------------------------------------------------------------------
+# 7. IDE, Editors & Operating System Metadata
+# -------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+Homestead.json
+Homestead.yaml
+
+# -------------------------------------------------------------------------
+# 8. Local Project Scratch & Workspace Overrides
+# -------------------------------------------------------------------------
+/.agents/
+/scratch/
+/.obsidian/
+
+# -------------------------------------------------------------------------
+# 9. Deployment Archives
+# -------------------------------------------------------------------------
+*.zip
+

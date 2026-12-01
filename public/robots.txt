@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+Allow: /build/
+Allow: /images/
+Allow: /storage/
+
+# Public Content Pages
+Allow: /about
+Allow: /programs
+Allow: /admissions
+Allow: /announcements
+Allow: /calendar
+Allow: /contact
+Allow: /handbook
+Allow: /student-handbook
+
+# Disallow Private Portals & Internal System Endpoints
+Disallow: /admin/
+Disallow: /teacher/
+Disallow: /student/
+Disallow: /parent/
+Disallow: /api/
+Disallow: /login
+Disallow: /login/
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /change-password
+Disallow: /notifications
+
+# Search Engine Sitemap Location
+Sitemap: https://christcenteredlipa.com/sitemap.xml
+Sitemap: /sitemap.xml

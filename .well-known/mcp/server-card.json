@@ -1,0 +1,109 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "schemaVersion": "1.0",
+  "protocolVersion": "2025-03-26",
+  "name": "christ-centered-academy-lipa",
+  "title": "Christ Centered Academy of Lipa City Inc. MCP Server",
+  "description": "Official Model Context Protocol (MCP) server for Christ Centered Academy of Lipa City Inc. (CCALCI). Provides public tools and resources for school profile lookup, Kindergarten to Grade 6 academic programs, admissions requirements, academic calendar events, and campus inquiries.",
+  "version": "1.0.0",
+  "vendor": {
+    "name": "Christ Centered Academy of Lipa City Inc.",
+    "url": "https://christcenteredlipa.com"
+  },
+  "homepage": "https://christcenteredlipa.com",
+  "documentationUrl": "https://christcenteredlipa.com/llms.txt",
+  "endpoint": "https://christcenteredlipa.com/api/mcp",
+  "url": "https://christcenteredlipa.com/api/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://christcenteredlipa.com/api/mcp"
+  },
+  "endpoints": [
+    {
+      "type": "streamable-http",
+      "url": "https://christcenteredlipa.com/api/mcp"
+    }
+  ],
+  "authentication": {
+    "type": "none",
+    "required": false
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_school_info",
+      "description": "Retrieve official school profile, address, contact details, office hours, mission, vision, and grade levels offered by Christ Centered Academy of Lipa City Inc.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "section": {
+            "type": "string",
+            "enum": ["all", "overview", "contact", "programs", "admissions", "faq"],
+            "description": "Optional section filter (defaults to all)."
+          }
+        }
+      }
+    },
+    {
+      "name": "ask_cca_assistant",
+      "description": "Ask the Christ Centered Academy AI Assistant a natural-language question about admissions, tuition, academic programs, school calendar, or student handbook policies.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "The question to ask the CCA Academic Assistant."
+          }
+        },
+        "required": ["query"]
+      }
+    },
+    {
+      "name": "get_public_page_markdown",
+      "description": "Fetch the clean Markdown representation of any public page on christcenteredlipa.com.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "string",
+            "enum": ["home", "about", "programs", "admissions", "announcements", "calendar", "contact", "handbook", "terms", "privacy"],
+            "description": "The public page identifier."
+          }
+        },
+        "required": ["page"]
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://christcenteredlipa.com/llms.txt",
+      "name": "LLMs Summary (llms.txt)",
+      "description": "Structured summary of Christ Centered Academy of Lipa City Inc. and links to key pages.",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://christcenteredlipa.com/llms-full.txt",
+      "name": "LLMs Full Documentation (llms-full.txt)",
+      "description": "Comprehensive reference covering programs, admissions, tuition policies, and FAQs.",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://christcenteredlipa.com/?format=markdown",
+      "name": "Homepage Markdown Representation",
+      "description": "Markdown version of the homepage.",
+      "mimeType": "text/markdown"
+    }
+  ]
+}
+

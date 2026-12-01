@@ -1,0 +1,39 @@
+# Christ Centered Academy of Lipa City Inc. (CCALCI)
+
+> Official website and academic portal system of Christ Centered Academy of Lipa City Inc. (CCA Lipa), a DepEd-recognized Christian elementary and preschool institution in Lipa City, Batangas, Philippines, offering Kindergarten through Grade 6 education anchored on Luke 2:52 ("And Jesus grew in wisdom and stature, and in favor with God and men").
+
+Christ Centered Academy of Lipa City Inc. nurtures young learners spiritually, academically, physically, and socially in a Christ-centered environment.
+
+## Institution Overview
+
+- **Official Name**: Christ Centered Academy of Lipa City Inc. (CCALCI)
+- **Motto / Tagline**: We do what we love, we love what we do • Faith, Excellence, Love
+- **Foundational Scripture**: Luke 2:52
+- **Grade Levels Offered**: Kindergarten, Primary (Grades 1–3), and Intermediate (Grades 4–6)
+- **Campus Address**: X5HC+28F, Purok 1, Brgy. Inosluban, Lipa City, 4217 Batangas, Philippines
+- **Coordinates**: 13.977559° N, 121.170747° E (Plus Code: X5HC+28F)
+- **Telephone**: (043) 404-9927
+- **Email**: ccalipainc@gmail.com
+- **Office Hours**: Monday – Friday, 7:00 AM – 5:00 PM (PST / UTC+8)
+
+## Key Public Pages
+
+- [Home](https://christcenteredlipa.com/): Institutional overview, Student Hub, Academic Programs (Kindergarten to Grade 6), latest announcements, and community reviews.
+- [About Our School](https://christcenteredlipa.com/about): Vision, Mission, Core Values (Faith, Excellence, Love), 4 Dimensions of Growth (Luke 2:52), and Educational Philosophy.
+- [Academic Programs](https://christcenteredlipa.com/programs): Detailed curriculum for Kindergarten, Primary Level (Grades 1–3), and Intermediate Level (Grades 4–6), co-curricular activities, campus facilities, and academic honors.
+- [Admissions & Enrollment](https://christcenteredlipa.com/admissions): Step-by-step enrollment guide, documentary requirements (PSA Birth Certificate, SF9 Report Card, LRN, Good Moral Certificate), payment schemes (Full Payment & 10-Month Installment), and tuition discounts (Sibling, Early Bird, Academic Honor).
+- [Announcements & Bulletins](https://christcenteredlipa.com/announcements): Official school bulletins, advisories, and campus news.
+- [School Calendar](https://christcenteredlipa.com/calendar): Academic year schedule, quarterly examinations, holidays, and institutional events.
+- [Student Handbook](https://christcenteredlipa.com/handbook): Student code of discipline, grading system, attendance policies, uniform guidelines, and child protection policy.
+- [Contact & Campus Location](https://christcenteredlipa.com/contact): Online inquiry form, department directory, campus visiting guide, and interactive campus map.
+- [Terms of Use](https://christcenteredlipa.com/terms): Website and portal terms of service.
+- [Privacy Notice](https://christcenteredlipa.com/privacy): Data Privacy Act of 2012 (RA 10173) compliance and learner data protection policy.
+
+## Agent & Machine-Readable Resources
+
+- [Full LLM Documentation](https://christcenteredlipa.com/llms-full.txt): Comprehensive Markdown reference covering programs, admissions, tuition policies, and FAQs.
+- [Homepage Markdown Alternate](https://christcenteredlipa.com/?format=markdown): Token-efficient Markdown representation of the homepage (also served via `Accept: text/markdown`).
+- [MCP Server Card (SEP-1649)](https://christcenteredlipa.com/.well-known/mcp/server-card.json): Model Context Protocol discovery metadata and tool definitions.
+- [MCP Endpoint](https://christcenteredlipa.com/api/mcp): Streamable HTTP JSON-RPC 2.0 MCP endpoint for querying school information, programs, admissions, and assistant tools.
+- [XML Sitemap](https://christcenteredlipa.com/sitemap.xml): Search engine and crawler sitemap.
+

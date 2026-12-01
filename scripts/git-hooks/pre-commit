@@ -1,0 +1,23 @@
+#!/bin/sh
+# ==============================================================================
+# CCA Production DevSecOps Guardrail: Local Pre-Commit Hook
+# Prevents direct commits onto the master branch.
+# ==============================================================================
+
+current_branch=$(git branch --show-current)
+
+if [ "$current_branch" = "master" ]; then
+    echo ""
+    echo "================================================================================"
+    echo " [SECURITY GUARDRAIL ERROR] Direct commits to 'master' are BLOCKED!"
+    echo " Rule: Rule #6 Git & master Branch Protection Guardrail."
+    echo " Detail: master branch is locked for fast-forward sync only ('git pull --ff-only')."
+    echo " Action Required: Create or checkout a feature branch before committing."
+    echo " Example: git checkout -b feature/your-feature-name"
+    echo "================================================================================"
+    echo ""
+    exit 1
+fi
+
+exit 0
+

@@ -1,0 +1,39 @@
+#!/bin/sh
+# ==============================================================================
+# CCA Production DevSecOps Guardrail: Local Pre-Push Hook
+# Prevents direct pushes, merges, rebases, or resets to master branch.
+# ==============================================================================
+
+current_branch=$(git branch --show-current)
+
+# Check if attempting to push while on master
+if [ "$current_branch" = "master" ]; then
+    echo ""
+    echo "================================================================================"
+    echo " [SECURITY GUARDRAIL ERROR] Direct push from 'master' is STRICTLY PROHIBITED!"
+    echo " Rule: Rule #6 Git & master Branch Protection Guardrail."
+    echo " Action Required: Push must originate from a feature or staging branch."
+    echo "================================================================================"
+    echo ""
+    exit 1
+fi
+
+# Check if any ref being pushed targets the master branch (including refspecs)
+while read -r local_ref local_oid remote_ref remote_oid; do
+    case "$remote_ref" in
+        refs/heads/master|master|*/master)
+            echo ""
+            echo "================================================================================"
+            echo " [SECURITY GUARDRAIL ERROR] Push targeting 'master' branch is BLOCKED!"
+            echo " Target Remote Ref: $remote_ref"
+            echo " Rule: Direct push, force push, or merge to 'master' is prohibited."
+            echo " Action Required: Submit changes via staging/feature branch PRs."
+            echo "================================================================================"
+            echo ""
+            exit 1
+            ;;
+    esac
+done
+
+exit 0
+

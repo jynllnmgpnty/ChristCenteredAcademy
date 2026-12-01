@@ -1,0 +1,53 @@
+# Christ Centered Academy of Lipa City Inc. (CCALCI) — Full Reference
+
+> Complete Markdown documentation for AI agents, search engines, and language models interacting with https://christcenteredlipa.com.
+
+## 1. Identity & Contact Information
+- **Legal Name**: Christ Centered Academy of Lipa City Inc. (CCALCI)
+- **Recognition**: Department of Education (DepEd) Recognized Private Christian School
+- **Address**: X5HC+28F, Purok 1, Brgy. Inosluban, Lipa City, 4217 Batangas, Philippines
+- **Phone**: (043) 404-9927
+- **Email**: ccalipainc@gmail.com
+- **Office Hours**: Monday to Friday, 7:00 AM – 5:00 PM
+- **Foundational Verse**: "And Jesus grew in wisdom and stature, and in favor with God and men." — Luke 2:52
+
+## 2. Vision, Mission & Core Values
+- **Vision**: To transform the lives of children who, like Christ, have the wisdom to deal with situations and higher learnings, are physically fit to do their work at home, in school, and in the community, are socially adjusted with others, and are God-fearing.
+- **Mission**: To create a loving environment where each individual will develop his/her full potential as a person and thus be inspired to do all things for God's glory.
+- **Core Values**:
+  1. **Faith**: Acknowledging Jesus Christ as Lord and Savior and the center of all learning.
+  2. **Excellence**: Giving our best in academics, character, and stewardship for God's glory.
+  3. **Love**: Accepting and serving one another through time, talents, and resources.
+
+## 3. Academic Programs Offered
+1. **Kindergarten (Early Childhood Education)**
+   - Focuses on foundational literacy, numeracy, motor development, Christian character formation, and joyful socialization.
+2. **Primary Elementary (Grades 1 to 3)**
+   - DepEd-aligned K–12 curriculum covering English, Mathematics, Science, Filipino, Araling Panlipunan, MAPEH, Christian Living / Values Education, and Computer Literacy.
+3. **Intermediate Elementary (Grades 4 to 6)**
+   - Advanced elementary preparation with Robotics/ICT enrichment, leadership formation, scientific inquiry, and high school readiness.
+
+## 4. Admissions & Enrollment Guide
+### Documentary Requirements
+- PSA Birth Certificate (original & photocopy)
+- Official Report Card (DepEd Form 138 / SF9) with Learner Reference Number (LRN)
+- Certificate of Good Moral Character (for transferees)
+- 2x2 ID Pictures (white background)
+- Early Childhood Development (ECD) Checklist (for incoming Grade 1)
+
+### Payment Schemes & Discounts
+- **Full Payment Scheme**: Full settlement upon enrollment.
+- **Installment Scheme**: Downpayment (Operational Service Fee / OSF + Activity Fee) upon enrollment followed by 10 monthly tuition installments (August to May).
+- **Available Discounts**:
+  - Sibling Discount (e.g., 20% tuition discount for 2nd child)
+  - Early Bird Registration Discount
+  - Academic Excellence / Honor Discounts
+
+## 5. Frequently Asked Questions (FAQ)
+- **What grade levels does CCA Lipa offer?**
+  Kindergarten through Grade 6 (Complete Elementary).
+- **Where is the campus located?**
+  Purok 1, Brgy. Inosluban, Lipa City, Batangas (Plus Code: X5HC+28F).
+- **How can parents monitor grades, attendance, and billing?**
+  Enrolled families receive credentials to the e-CCA Parent & Student Portals for real-time access to quarterly grades, daily attendance, tuition ledgers, official receipts, and direct teacher messaging.
+
