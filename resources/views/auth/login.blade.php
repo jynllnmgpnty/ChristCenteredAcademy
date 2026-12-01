@@ -1193,9 +1193,6 @@
                             @enderror
                         </div>
 
-                        {{-- Cloudflare Turnstile Human Verification --}}
-                        <x-turnstile />
-
                         {{-- Submit Button --}}
                         <button 
                             type="submit" 

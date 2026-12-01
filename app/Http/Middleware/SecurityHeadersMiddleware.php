@@ -80,12 +80,12 @@ class SecurityHeadersMiddleware
 
         // Content Security Policy (CSP) tailored for CCA application requirements
         $csp = "default-src 'self'; " .
-               "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com https://connect.facebook.net https://challenges.cloudflare.com; " .
+               "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com https://connect.facebook.net; " .
                "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com; " .
                "font-src 'self' https://fonts.gstatic.com data:; " .
                "img-src 'self' data: https: blob:; " .
                "media-src 'self' data: https:; " .
-               "frame-src 'self' https://*.facebook.com https://www.google.com https://maps.google.com https://*.google.com https://challenges.cloudflare.com https://*.openstreetmap.org; " .
+               "frame-src 'self' https://*.facebook.com https://www.google.com https://maps.google.com https://*.google.com https://*.openstreetmap.org; " .
                "connect-src 'self' https:; " .
                "worker-src 'self'; " .
                "manifest-src 'self'; " .

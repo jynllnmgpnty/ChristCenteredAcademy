@@ -323,8 +323,6 @@
                     <div class="req-item" id="req_spec"><i data-lucide="circle" style="width: 12px; height: 12px;"></i> Special character (!@#$%&*?_-)</div>
                 </div>
 
-                <x-turnstile />
-
                 <button type="submit" class="btn-submit">
                     <i data-lucide="check-circle" style="width: 16px; height: 16px;"></i> Save New Password & Sign In
                 </button>

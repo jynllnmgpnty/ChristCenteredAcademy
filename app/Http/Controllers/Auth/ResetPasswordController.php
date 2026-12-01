@@ -4,12 +4,10 @@ namespace App\Http\Controllers\Auth;
 
 use App\Http\Controllers\Controller;
 use App\Models\User;
-use App\Rules\Turnstile;
 use Illuminate\Http\Request;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
-use Illuminate\Validation\Rule;
 use Illuminate\Validation\Rules\Password;
 
 class ResetPasswordController extends Controller
@@ -40,10 +38,6 @@ class ResetPasswordController extends Controller
                     ->mixedCase()
                     ->numbers()
                     ->symbols(),
-            ],
-            'cf-turnstile-response' => [
-                Rule::when(!app()->environment('testing') || config('services.turnstile.testing_enabled', false), ['required']),
-                new Turnstile,
             ],
         ], [
             'password.confirmed' => 'The password confirmation does not match.',

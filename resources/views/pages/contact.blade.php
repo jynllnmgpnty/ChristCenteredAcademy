@@ -1461,8 +1461,6 @@
                             @enderror
                         </div>
 
-                        <x-turnstile />
-
                         <button type="submit" class="btn-submit-inquiry">
                             <i data-lucide="send" style="width: 18px; height: 18px;"></i>
                             <span>Submit Message</span>

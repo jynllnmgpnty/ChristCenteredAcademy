@@ -274,8 +274,6 @@
                     </small>
                 </div>
 
-                <x-turnstile />
-
                 <button type="submit" class="btn-submit">
                     <i data-lucide="send" style="width: 16px; height: 16px;"></i> Send Password Reset Link
                 </button>

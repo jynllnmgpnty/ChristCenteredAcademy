@@ -109,7 +109,7 @@ This repository includes a production `Dockerfile`, `docker/entrypoint.sh`, and 
      - `APP_KEY` — generate locally with `php artisan key:generate --show`
      - `APP_URL` — your Render service URL (e.g. `https://christ-centered-academy.onrender.com`)
      - `DB_URL` — your Supabase PostgreSQL connection string
-     - Optional integration keys: `GEMINI_API_KEY`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`
+     - Optional integration keys: `GEMINI_API_KEY`, `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`
 3. **Database Migrations & Seeding:**
    - With `RUN_MIGRATIONS_ON_BOOT=true` (configured in `render.yaml`), migrations run automatically on container startup.
    - To seed initial accounts/CMS data after the first deploy, run `php artisan db:seed --force` from the Render Shell.

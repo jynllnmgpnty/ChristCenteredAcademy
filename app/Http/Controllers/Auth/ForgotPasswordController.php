@@ -7,13 +7,11 @@ use App\Models\User;
 use App\Models\Student;
 use App\Models\ParentRecord;
 use App\Mail\ParentPasswordResetMail;
-use App\Rules\Turnstile;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Str;
-use Illuminate\Validation\Rule;
 
 class ForgotPasswordController extends Controller
 {
@@ -31,13 +29,6 @@ class ForgotPasswordController extends Controller
      */
     public function sendResetLinkEmail(Request $request)
     {
-        $request->validate([
-            'cf-turnstile-response' => [
-                Rule::when(!app()->environment('testing') || config('services.turnstile.testing_enabled', false), ['required']),
-                new Turnstile,
-            ],
-        ]);
-
         $input = trim($request->input('identifier') ?? $request->input('email') ?? '');
 
         if (empty($input)) {

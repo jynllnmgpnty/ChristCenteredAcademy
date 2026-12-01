@@ -3,7 +3,6 @@
 namespace App\Http\Controllers\Auth;
 
 use App\Http\Controllers\Controller;
-use App\Rules\Turnstile;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Validation\Rule;
@@ -45,10 +44,6 @@ class LoginController extends Controller
             'password' => ['required'],
             'terms'    => [
                 Rule::when(!app()->environment('testing') || $request->has('test_enforce_terms'), ['accepted']),
-            ],
-            'cf-turnstile-response' => [
-                Rule::when(!app()->environment('testing') || config('services.turnstile.testing_enabled', false), ['required']),
-                new Turnstile,
             ],
         ], [
             'terms.accepted' => 'Please check the box to agree to the Terms and Conditions and acknowledge the Privacy Policy before signing in.',
